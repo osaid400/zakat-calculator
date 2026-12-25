@@ -1,0 +1,10 @@
+
+# saved data
+zakat_record.txt
+rates.txt
+temp.txt
+ 
+# compiled files
+*.exe
+*.o
+ 
